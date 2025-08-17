@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# Visual Studio Code
+.vscode/
+
+
+
+# Add to existing .gitignore
+.env
+hardhat.config.js
+node_modules
+artifacts/@openzeppelin/contracts/token/ERC20
